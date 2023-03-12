@@ -61,7 +61,7 @@ If `CLASSPATH` System variable does not exist do the following:
 >
 >C:\javagaming\vecmath\vecmath.jar
 
-![CLASSPATH ENVIRONMENT VARIABLES](_course_readme_assets/classpath_environment_variables.png)
+![CLASSPATH ENVIRONMENT VARIABLES](https://github.com/matt2ology/csc165-computer-game-architecture-and-Implementation/blob/main/_course_readme_assets/classpath_environment_variables.png)
 
 #### [VS Code Reference Libraries setup paths](https://code.visualstudio.com/docs/java/java-project)
 
