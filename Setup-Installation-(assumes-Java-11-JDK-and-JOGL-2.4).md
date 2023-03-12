@@ -69,6 +69,8 @@ If `CLASSPATH` System variable does not exist do the following:
 "C:\javagaming\jogl\jogl-all.jar" "C:\javagaming\jogl\gluegen-rt.jar" "C:\javagaming\jogl\joal.jar" "C:\javagaming\joml\joml-1.10.0.jar" "C:\javagaming\jinput\jinput.jar" "C:\javagaming\jbullet\jbullet.jar" "C:\javagaming\vecmath\vecmath.jar"
 ```
 
+![Add Reference Libraries for TAGE dependencies](https://github.com/matt2ology/csc165-computer-game-architecture-and-Implementation/blob/main/_course_readme_assets/vs_code_reference_libraries_setup_paths.png)
+
 #### `PATH` Environment Variable Set-up
 
 Add `..\jinput\lib` to the `PATH` environment variable
