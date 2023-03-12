@@ -76,7 +76,7 @@ Add `..\jinput\lib` to the `PATH` environment variable
 - Jinput - include path lib into the `PATH` value:
   > C:\\javagaming\\jinput\lib
 
-![PATH ENVIRONEMENT VARIABLE](_course_readme_assets/path_environment_variable.png)
+![PATH ENVIRONEMENT VARIABLE](https://github.com/matt2ology/csc165-computer-game-architecture-and-Implementation/blob/main/_course_readme_assets/path_environment_variable.png)
 
 ## Compile TAGE
 
